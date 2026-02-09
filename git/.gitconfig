@@ -1,0 +1,16 @@
+[user]
+	name = ycluis
+	email = ycluisdev@gmail.com
+	signingkey = /Users/luishau/.ssh/KEY.PUB
+[gpg]
+	format = ssh
+[gpg "ssh"]
+	program = /Applications/1Password.app/Contents/MacOS/op-ssh-sign
+[commit]
+	gpgsign = true
+[push]
+    autoSetupRemote = true
+[tag]
+	gpgSign = true
+[alias]
+  cleanup-pr = "!git branch -d @{-1} && git remote prune origin"

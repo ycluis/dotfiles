@@ -1,0 +1,10 @@
+{
+  "name": "git-standup",
+  "description": "Summarize recent work and commit history using git-standup. This skill should be used when users ask to review what they've done recently, create standup reports, summarize commit history, or recall recent development work across one or multiple repositories.",
+  "source": "./",
+  "strict": false,
+  "version": "1.0.0",
+  "category": "developer-tools",
+  "keywords": ["git", "standup", "commits", "history", "summary", "reporting", "development"],
+  "skills": ["./git-standup"]
+}
